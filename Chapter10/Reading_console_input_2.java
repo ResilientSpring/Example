@@ -16,6 +16,8 @@ public class Reading_console_input_2 {
 			System.out.print(data[i]);
 		}
 		
+		System.out.println();
+		System.out.println("The total number of bytes read into the buffer: " + n);
 
 	}
 
